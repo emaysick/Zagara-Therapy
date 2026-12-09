@@ -472,3 +472,8 @@ p { margin: 0 0 18px; }
   line-height: 1.6;
   color: var(--muted);
 }
+.consultation-note a.button {
+  color: var(--cream, #F7F3EC);
+  text-decoration: none;
+  margin-bottom: 16px;
+}
