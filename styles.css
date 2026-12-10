@@ -477,3 +477,14 @@ p { margin: 0 0 18px; }
   text-decoration: none;
   margin-bottom: 16px;
 }
+.footer-address {
+  margin: 12px 0 0;
+  font-size: .86rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.footer-address a {
+  color: var(--earth);
+  text-underline-offset: 4px;
+}
