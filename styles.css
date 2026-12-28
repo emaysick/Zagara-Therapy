@@ -617,3 +617,12 @@ p { margin: 0 0 18px; }
     margin: 1.5rem auto;
   }
 }
+@media (min-width: 900px) {
+  .section:has(.clinician-photo) {
+    padding-top: 60px;
+  }
+
+  .section:has(.clinician-photo) .prose > h2:first-child {
+    margin-top: 0;
+  }
+}
