@@ -575,3 +575,16 @@ p { margin: 0 0 18px; }
     background-position: center 60%;
   }
 }
+/* OCD treatment portrait */
+
+.ocd-treatment-photo img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+@media (min-width: 900px) {
+  .ocd-treatment-photo {
+    width: 38%;
+  }
+}
