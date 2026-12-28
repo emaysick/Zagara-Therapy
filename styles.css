@@ -557,3 +557,8 @@ p { margin: 0 0 18px; }
   object-fit: cover;
   object-position: 40% center;
 }
+.about-personal-photo img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center bottom;
+}
