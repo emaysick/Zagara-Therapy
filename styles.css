@@ -626,3 +626,31 @@ p { margin: 0 0 18px; }
     margin-top: 0;
   }
 }
+/* Telehealth photography */
+
+.telehealth-photo {
+  float: right;
+  width: 36%;
+  max-width: 280px;
+  margin: 0.5rem 0 1.5rem 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.telehealth-photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+@media (max-width: 768px) {
+  .telehealth-photo {
+    float: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 1.5rem auto;
+  }
+}
