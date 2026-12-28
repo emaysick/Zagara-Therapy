@@ -552,3 +552,8 @@ p { margin: 0 0 18px; }
     margin: 0 auto;
   }
 }
+.about-intro-photo img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 40% center;
+}
