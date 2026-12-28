@@ -488,3 +488,67 @@ p { margin: 0 0 18px; }
   color: var(--earth);
   text-underline-offset: 4px;
 }
+/* Zagara professional photography */
+
+.about-portrait {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+}
+
+.zagara-photo {
+  margin: 1.5rem 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.zagara-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.photo-right {
+  float: right;
+  width: 42%;
+  margin: 0.5rem 0 1.5rem 2rem;
+}
+
+.photo-left {
+  float: left;
+  width: 42%;
+  margin: 0.5rem 2rem 1.5rem 0;
+}
+
+.photo-wide {
+  width: 100%;
+  max-width: 900px;
+  margin: 2rem auto;
+}
+
+.photo-clear {
+  clear: both;
+}
+
+@media (max-width: 768px) {
+  .photo-left,
+  .photo-right {
+    float: none;
+    width: 100%;
+    max-width: 420px;
+    margin: 1.5rem auto;
+  }
+
+  .about-portrait {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
